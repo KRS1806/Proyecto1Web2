@@ -1,0 +1,19 @@
+{
+  "name": "cabina-api",
+  "version": "1.0.0",
+  "description": "REST API to manage a rehearsal studio: rooms, bands, musicians, equipment, bookings and loans",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.9",
+    "express": "^5.3.0",
+    "mongoose": "^9.11.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
